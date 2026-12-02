@@ -201,6 +201,9 @@
         "numAutorisationArhgos": {
           "type": "string"
         },
+        "numAutorisationSiAut ": {
+          "type": "string"
+        },
         "dateDebutActiviteAutorisee": {
           "type": "string"
         },
